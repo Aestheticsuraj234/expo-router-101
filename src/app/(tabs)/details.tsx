@@ -1,14 +1,14 @@
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
 
-const settings = () => {
+const Details = () => {
   return (
     <View>
-      <Text>settings</Text>
+      <Text>Details</Text>
     </View>
   );
 };
 
-export default settings;
+export default Details;
 
 const styles = StyleSheet.create({});

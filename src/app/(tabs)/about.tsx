@@ -1,14 +1,16 @@
+import { Link } from "expo-router";
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
 
-const OverViewIndex = () => {
+const About = () => {
   return (
     <View>
-      <Text>OverViewIndex</Text>
+      <Text>About</Text>
+      <Link href={"/details"}>Go to details</Link>
     </View>
   );
 };
 
-export default OverViewIndex;
+export default About;
 
 const styles = StyleSheet.create({});
